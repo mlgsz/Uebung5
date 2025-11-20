@@ -17,7 +17,7 @@ public class H1_main {
             left++;
             right--;
         }
-            //Variante 2 ohne Schleife
+        //Variante 2 ohne Schleife
 //        int temp1 = myArray[1];
 //        int temp2 = myArray[0];
 //
@@ -26,6 +26,6 @@ public class H1_main {
 //        myArray[2] = temp1;
 //        myArray[3] = temp2;
 
-            System.out.println(Arrays.toString(myArray));
-        }
+        System.out.println(Arrays.toString(myArray));
     }
+}
