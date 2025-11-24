@@ -12,7 +12,7 @@ public class H3_main {
         for (int i = 0; i < werte.length; i++) {
             einheiten[0][i] = werte[i];
         }
-        int input = 78589;
+        int input = 49999;
 
         for (int i = 0; i < werte.length; i++) {
             einheiten[1][i] = input / einheiten[0][i];

@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class H1_main {
     public static void main(String[] args) {
-        int[] myArray = {5, 6, 7, 10};
+        int[] myArray = {10};
 //Variante 1 mit while-Schleife
         int left = 0;
         int right = myArray.length - 1;
